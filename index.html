@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Choose your plan</h1>
+
+  <div class="billing">
+    <span>Monthly</span>
+    <label class="switch">
+      <input type="checkbox" id="billing" aria-label="Yearly billing">
+      <span class="slider"></span>
+    </label>
+    <span>Yearly <small>Save up to 20%</small></span>
+  </div>
+
+  <main>
+    <article class="card">
+      <h2>Basic</h2>
+      <p class="price" data-monthly="199" data-yearly="1990"></p>
+      <ul><li>1 user</li><li>5 projects</li><li>Email support</li></ul>
+      <button type="button">Get Basic</button>
+    </article>
+
+    <article class="card popular">
+      <span class="ribbon">Popular</span>
+      <h2>Pro</h2>
+      <p class="price" data-monthly="499" data-yearly="4790"></p>
+      <ul><li>5 users</li><li>Unlimited projects</li><li>Priority support</li></ul>
+      <button type="button">Get Pro</button>
+    </article>
+
+    <article class="card">
+      <span class="ribbon">Best Value</span>
+      <h2>Business</h2>
+      <p class="price" data-monthly="999" data-yearly="9590"></p>
+      <ul><li>Unlimited users</li><li>Advanced reports</li><li>24/7 support</li></ul>
+      <button type="button">Get Business</button>
+    </article>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
